@@ -1,5 +1,7 @@
 # Relative Investing
 
+![Relative intelligence for portfolio selection. Compare the market with your holdings across return, risk and diversification. In this example a fund beats the existing holding, trails the index and has a smaller drawdown than either.](https://raw.githubusercontent.com/RelativeInvesting/.github/main/profile/relative-intelligence.svg)
+
 > “I would argue that one filter that’s useful in investing is the simple idea of opportunity cost.”
 >
 > — Charlie Munger, [Berkshire Hathaway annual meeting, 1997](https://buffett.cnbc.com/video/1997/05/05/afternoon-session---1997-berkshire-hathaway-annual-meeting.html)
